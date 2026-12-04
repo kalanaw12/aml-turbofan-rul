@@ -1,0 +1,22 @@
+channel,symbol,description,unit,std,spearman_rho,kept
+s1,T2,Total temperature at fan inlet,°R,0.0,,False
+s2,T24,Total temperature at LPC outlet,°R,0.5000532700606232,-0.6285880946546006,True
+s3,T30,Total temperature at HPC outlet,°R,6.131149519690819,-0.605608784737752,True
+s4,T50,Total temperature at LPT outlet,°R,9.000604780543714,-0.7017713035513337,True
+s5,P2,Pressure at fan inlet,psia,5.329199674912836e-15,,False
+s6,P15,Total pressure in bypass duct,psia,0.0013889849127073114,,False
+s7,P30,Total pressure at HPC outlet,psia,0.8850922576634073,0.6788452278745494,True
+s8,Nf,Physical fan speed,rpm,0.07098547889092417,-0.573863934938421,True
+s9,Nc,Physical core speed,rpm,22.082879525066232,-0.3220138941072293,True
+s10,epr,Engine pressure ratio (P50/P2),–,0.0,,False
+s11,Ps30,Static pressure at HPC outlet,psia,0.2670873986396848,-0.7181317192085387,True
+s12,phi,Ratio of fuel flow to Ps30,pps/psi,0.7375533922097114,0.6931487099104524,True
+s13,NRf,Corrected fan speed,rpm,0.07191891569857814,-0.5725486856446357,True
+s14,NRc,Corrected core speed,rpm,19.076175975953106,-0.20179200353811325,True
+s15,BPR,Bypass ratio,–,0.03750503795196652,-0.6659053348298762,True
+s16,farB,Burner fuel-air ratio,–,3.469531038354711e-18,,False
+s17,htBleed,Bleed enthalpy,–,1.548763024614299,-0.6293968932564037,True
+s18,Nf_dmd,Demanded fan speed,rpm,0.0,,False
+s19,PCNfR_dmd,Demanded corrected fan speed,rpm,0.0,,False
+s20,W31,HPT coolant bleed,lbm/s,0.18074642787366083,0.6533362855586343,True
+s21,W32,LPT coolant bleed,lbm/s,0.10825087474491234,0.6574169005272447,True

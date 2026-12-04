@@ -1,0 +1,8 @@
+# Versions used for the results in the paper (Python 3.12.6). Newer versions should work.
+numpy>=2.0          # used: 2.5.5
+pandas>=2.2         # used: 2.3.0
+scikit-learn>=1.6   # used: 1.9.1
+matplotlib>=3.9     # used: 3.10.3
+nbformat>=5.9       # only for src/py_to_ipynb.py
+jupyter             # to open and run the notebooks
+seaborn             # only for the first-version notebook rul_fd001_full.ipynb
